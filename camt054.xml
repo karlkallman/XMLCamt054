@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.054.001.04">
+	<BkToCstmrDbtCdtNtfctn>
+		<GrpHdr>
+			<MsgId>MSG20251106</MsgId>
+			<CreDtTm>2025-11-06T10:00:00</CreDtTm>
+			<NbOfNtfctns>1</NbOfNtfctns>
+		</GrpHdr>
+		<Ntfctn>
+			<Id>NOTIF-001</Id>
+			<ElctrncSeqNb>1</ElctrncSeqNb>
+			<Acct>
+				<Id>
+					<IBAN>SE3550000000054910000003</IBAN>
+				</Id>
+				<Ccy>SEK</Ccy>
+			</Acct>
+
+			<!-- Första transaktionen -->
+			<Ntry>
+				<Amt Ccy="SEK">5000.00</Amt>
+				<CdtDbtInd>CRDT</CdtDbtInd>
+				<BookgDt>
+					<Dt>2025-11-06</Dt>
+				</BookgDt>
+				<ValDt>
+					<Dt>2025-11-06</Dt>
+				</ValDt>
+				<NtryDtls>
+					<TxDtls>
+						<Refs>
+							<EndToEndId>PAYMENT-1234</EndToEndId>
+						</Refs>
+						<RmtInf>
+							<Ustrd>Betalning från kund #1234</Ustrd>
+						</RmtInf>
+					</TxDtls>
+				</NtryDtls>
+			</Ntry>
+
+			<!-- Andra transaktionen -->
+			<Ntry>
+				<Amt Ccy="SEK">-250.00</Amt>
+				<CdtDbtInd>DBIT</CdtDbtInd>
+				<BookgDt>
+					<Dt>2025-11-05</Dt>
+				</BookgDt>
+				<ValDt>
+					<Dt>2025-11-05</Dt>
+				</ValDt>
+				<NtryDtls>
+					<TxDtls>
+						<Refs>
+							<EndToEndId>FEE-001</EndToEndId>
+						</Refs>
+						<RmtInf>
+							<Ustrd>Serviceavgift november</Ustrd>
+						</RmtInf>
+					</TxDtls>
+				</NtryDtls>
+			</Ntry>
+		</Ntfctn>
+	</BkToCstmrDbtCdtNtfctn>
+</Document>
