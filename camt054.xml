@@ -32,7 +32,7 @@
 							<EndToEndId>PAYMENT-1234</EndToEndId>
 						</Refs>
 						<RmtInf>
-							<Ustrd>Betalning från kund #1234</Ustrd>
+							<Ustrd>Betalning av faktura 9E3FBCE4-0001 från kund #1234 </Ustrd>
 						</RmtInf>
 					</TxDtls>
 				</NtryDtls>
@@ -54,7 +54,7 @@
 							<EndToEndId>FEE-001</EndToEndId>
 						</Refs>
 						<RmtInf>
-							<Ustrd>Serviceavgift november</Ustrd>
+							<Ustrd>Serviceavgift november F5110D4B-0003</Ustrd>
 						</RmtInf>
 					</TxDtls>
 				</NtryDtls>
