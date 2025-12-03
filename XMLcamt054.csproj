@@ -12,12 +12,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Content Include="Camt54_100340523_202511250804262066.xml">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-  </ItemGroup>
-
-  <ItemGroup>
     <None Update="camt054.xml">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
